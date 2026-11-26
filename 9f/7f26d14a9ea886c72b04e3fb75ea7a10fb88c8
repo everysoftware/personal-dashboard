@@ -1,0 +1,26 @@
+libs/modules/ai/web/src/lib/i18n/en.json
+  s_3de559d3a553f0::t_d8e9c3529ee17c 110,112
+libs/modules/ai/web/src/lib/i18n/ru.json
+  s_3de559d3a553f0::t_887667f7d27b3d 110,112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9f7f26d14a9ea886c72b04e3fb75ea7a10fb88c8",
+  "prompts": {},
+  "humans": {
+    "h_529fe6ff27bd38": {
+      "author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  },
+  "sessions": {
+    "s_3de559d3a553f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ea8b-b51e-79b3-8df5-b0a959d02cc5",
+        "model": "unknown"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
